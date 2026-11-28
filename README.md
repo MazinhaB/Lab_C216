@@ -244,6 +244,6 @@ Os workflows são acionados por alterações relevantes na branch `projeto-final
 
 ## Vídeo demonstrativo
 
-**Link do vídeo:** ... .
+**Link do vídeo:** https://youtu.be/9RW0Jy_JOB8
 
 O vídeo apresenta a proposta e a arquitetura do Cthulhu's Hub, a inicialização com Docker Compose, o CRUD de campanhas e investigadores, a persistência dos dados e os testes automatizados.
